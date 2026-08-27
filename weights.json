@@ -1,0 +1,15 @@
+{
+  "agent_weights": {
+    "pattern": 0.10,
+    "behavior": 0.65,
+    "network": 0.25,
+    "biometric": 0.0
+  },
+  "behavior_rule_bonuses": {
+    "high_amount_ratio": 20,
+    "long_confirmation_delay": 15,
+    "multiple_amount_edits": 15,
+    "warning_dismissed": 20,
+    "interaction_anomaly": 15
+  }
+}

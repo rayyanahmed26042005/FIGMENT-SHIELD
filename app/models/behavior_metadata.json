@@ -1,0 +1,29 @@
+{
+  "version": "1.2.0",
+  "numerical_features": [
+    "amount",
+    "average_amount_30d",
+    "amount_ratio",
+    "merchant_seen_before",
+    "receiver_seen_before",
+    "transaction_count_1h",
+    "transaction_count_24h",
+    "hour_of_day",
+    "new_device",
+    "location_changed",
+    "confirmation_dwell_time_ms",
+    "amount_entry_duration_ms",
+    "largest_pause_during_amount_entry_ms",
+    "amount_edit_count",
+    "recipient_change_count",
+    "back_navigation_count",
+    "retry_attempt_count",
+    "warning_dismissed",
+    "recipient_verified_before_payment"
+  ],
+  "categorical_features": [
+    "network_type",
+    "payment_mode"
+  ],
+  "contamination": 0.03
+}

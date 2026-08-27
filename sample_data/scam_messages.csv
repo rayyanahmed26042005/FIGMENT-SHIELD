@@ -1,0 +1,7 @@
+message,is_scam,scam_type
+"URGENT: Verify your SBI KYC to prevent account suspension immediately! Click http://sbi-kyc.in",true,KYC_SCAM
+"Congratulations! You won Rs 50000 cashback prize. Pay processing fee of Rs 499 to claim.",true,CASHBACK_SCAM
+"Dear Customer, your electricity connection will be disconnected tonight. Contact bank desk immediately.",true,UTILITY_SCAM
+"Paying Swiggy food order #82910",false,LEGIT
+"Dinner with friends",false,LEGIT
+"Monthly apartment maintenance rent",false,LEGIT

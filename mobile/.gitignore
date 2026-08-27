@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+
+# RN
+.buckconfig
+
+# Bundle
+*.bundle
+
+# Metro
+.metro-health-check*
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Build
+android/app/build/
+android/build/
+android/.gradle/
+
+# Test
+coverage/
+
+# Misc
+*.hprof
+*.jks
+*.keystore

@@ -1,0 +1,32 @@
+# FIGMENT Backend - UPI Fraud Detection Middleware
+# Core Framework
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-dotenv
+
+# Database Drivers
+motor          # Async MongoDB
+redis          # Redis driver
+neo4j          # Neo4j driver
+
+# ML / Numerical
+scikit-learn
+numpy
+pandas         # Bootstrap/training dataset loading
+joblib
+
+# Graph simulation fallback
+networkx
+
+# HTTP Client
+httpx
+
+# Utilities
+python-dateutil
+
+# Testing
+pytest
+pytest-asyncio
+

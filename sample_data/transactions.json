@@ -1,0 +1,95 @@
+[
+  {
+    "transaction_id": "TXN1002345",
+    "user_id": "USR1023",
+    "sender_vpa": "rayyan@oksbi",
+    "receiver_vpa": "swiggy@okaxis",
+    "merchant_name": "Swiggy Hyderabad",
+    "merchant_category": "FOOD_DELIVERY",
+    "amount": 249.50,
+    "currency": "INR",
+    "payment_mode": "UPI_INTENT",
+    "timestamp": "2026-08-21T14:31:55Z",
+    "bank": "SBI",
+    "device": {
+      "device_id": "DEV_SAMSUNG_M35",
+      "device_model": "Samsung M35",
+      "os": "Android 15",
+      "app_version": "1.0.0"
+    },
+    "network": {
+      "ip_hash": "IP_HASH_JIO_01",
+      "network_type": "WIFI",
+      "carrier": "Jio"
+    },
+    "location": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "lat": 17.385,
+      "lon": 78.486
+    },
+    "message": "Paying Swiggy order #83921"
+  },
+  {
+    "transaction_id": "TXN1002346",
+    "user_id": "USR1023",
+    "sender_vpa": "rayyan@oksbi",
+    "receiver_vpa": "scam_kyc@upi",
+    "merchant_name": "Fake KYC Portal",
+    "merchant_category": "UNKNOWN",
+    "amount": 9999.00,
+    "currency": "INR",
+    "payment_mode": "UPI_COLLECT",
+    "timestamp": "2026-08-21T02:15:00Z",
+    "bank": "SBI",
+    "device": {
+      "device_id": "DEV_NEW_UNKNOWN",
+      "device_model": "Redmi Note 10",
+      "os": "Android 12",
+      "app_version": "1.0.0"
+    },
+    "network": {
+      "ip_hash": "IP_HASH_SUSPICIOUS",
+      "network_type": "MOBILE",
+      "carrier": "Airtel"
+    },
+    "location": {
+      "city": "Delhi",
+      "state": "Delhi",
+      "lat": 28.704,
+      "lon": 77.102
+    },
+    "message": "URGENT: Verify KYC immediately to prevent account suspension! Click http://sbi-kyc-update.com"
+  },
+  {
+    "transaction_id": "TXN1002347",
+    "user_id": "USR1024",
+    "sender_vpa": "ananya@okhdfc",
+    "receiver_vpa": "amazon@okicici",
+    "merchant_name": "Amazon India",
+    "merchant_category": "ELECTRONICS",
+    "amount": 1499.00,
+    "currency": "INR",
+    "payment_mode": "UPI_INTENT",
+    "timestamp": "2026-08-21T11:20:10Z",
+    "bank": "HDFC",
+    "device": {
+      "device_id": "DEV_IPHONE_15",
+      "device_model": "iPhone 15",
+      "os": "iOS 17.5",
+      "app_version": "1.0.0"
+    },
+    "network": {
+      "ip_hash": "IP_HASH_AIRTEL_WIFI",
+      "network_type": "WIFI",
+      "carrier": "Airtel"
+    },
+    "location": {
+      "city": "Bangalore",
+      "state": "Karnataka",
+      "lat": 12.971,
+      "lon": 77.594
+    },
+    "message": "Amazon order payment"
+  }
+]

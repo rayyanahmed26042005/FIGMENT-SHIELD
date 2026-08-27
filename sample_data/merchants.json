@@ -1,0 +1,34 @@
+[
+  {
+    "merchant_id": "MCH001",
+    "vpa": "swiggy@okaxis",
+    "name": "Swiggy",
+    "category": "FOOD_DELIVERY",
+    "blacklisted": false,
+    "risk_score": 2
+  },
+  {
+    "merchant_id": "MCH002",
+    "vpa": "zomato@okhdfc",
+    "name": "Zomato",
+    "category": "FOOD_DELIVERY",
+    "blacklisted": false,
+    "risk_score": 3
+  },
+  {
+    "merchant_id": "MCH003",
+    "vpa": "scam_kyc@upi",
+    "name": "Fake KYC Portal",
+    "category": "UNKNOWN",
+    "blacklisted": true,
+    "risk_score": 95
+  },
+  {
+    "merchant_id": "MCH004",
+    "vpa": "lottery_win@upi",
+    "name": "Lucky Winner Prize",
+    "category": "UNKNOWN",
+    "blacklisted": true,
+    "risk_score": 90
+  }
+]

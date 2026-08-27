@@ -1,0 +1,32 @@
+[
+  {
+    "user_id": "USR1023",
+    "name": "Rayyan Ahmed",
+    "bank": "SBI",
+    "home_city": "Hyderabad",
+    "home_state": "Telangana",
+    "home_lat": 17.385,
+    "home_lon": 78.486,
+    "known_devices": ["DEV_SAMSUNG_M35"],
+    "average_amount": 380.00,
+    "total_transactions": 45,
+    "favorite_merchants": ["Swiggy", "Zomato", "Amazon"],
+    "favorite_receivers": ["swiggy@okaxis", "zomato@okhdfc"],
+    "risk_level": "LOW"
+  },
+  {
+    "user_id": "USR1024",
+    "name": "Ananya Sharma",
+    "bank": "HDFC",
+    "home_city": "Bangalore",
+    "home_state": "Karnataka",
+    "home_lat": 12.971,
+    "home_lon": 77.594,
+    "known_devices": ["DEV_IPHONE_15"],
+    "average_amount": 1200.00,
+    "total_transactions": 82,
+    "favorite_merchants": ["Amazon", "Flipkart", "Uber"],
+    "favorite_receivers": ["amazon@okicici", "flipkart@okaxis"],
+    "risk_level": "LOW"
+  }
+]
